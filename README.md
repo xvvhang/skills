@@ -14,13 +14,15 @@ A personal collection of Agent Skills by [Alec Xu](https://github.com/xvvhang), 
 
 ## Skills
 
-No skills have been added yet. This repository is currently initialized with the standard framework, templates, local installer, and CI validation — ready to populate under `skills/<skill-name>/`.
+| Skill | Purpose | Template |
+| --- | --- | --- |
+| [repository-bootstrap](skills/repository-bootstrap/SKILL.md) | Set up new repositories or assess and maintain existing ones for coding agents. Covers project structure, documentation, local development, and isolated verification. | [Project parameters](skills/repository-bootstrap/assets/project-parameters.yaml) |
 
 ## Installation
 
 ### Using `npx skills`
 
-Once skills are added to this repository, install them with the [Skills CLI](https://github.com/vercel-labs/skills):
+Use the [Skills CLI](https://github.com/vercel-labs/skills) to install published skills.
 
 ```bash
 # Interactive install (project scope)
@@ -94,7 +96,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for frontmatter rules and authoring guide
 │   ├── new-skill.sh         # Scaffold a new skill from the template
 │   └── validate-skills.py   # Pure-Python validator (agentskills.io spec)
 ├── skills/
-│   └── .gitkeep             # Skills live in skills/<skill-name>/SKILL.md
+│   └── repository-bootstrap/  # Repository assessment and setup
 ├── templates/
 │   └── SKILL.md.tmpl        # Frontmatter and section template
 ├── CONTRIBUTING.md
