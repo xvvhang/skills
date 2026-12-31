@@ -17,6 +17,9 @@ Compatible with Antigravity, Claude Code, Codex, OpenCode, and `npx skills`.
 | Skill | Purpose | Template |
 | --- | --- | --- |
 | [repository-bootstrap](skills/repository-bootstrap/SKILL.md) | Scaffolds new repositories and improves `AGENTS.md`, local setup, and verification scripts in existing ones. | [Project parameters](skills/repository-bootstrap/assets/project-parameters.yaml) |
+| [spec-alignment](skills/spec-alignment/SKILL.md) | Checks expected behavior against the PRD when a request arrives or a conflict surfaces, and determines whether a reported bug needs a fix. | — |
+| [design-principles](skills/design-principles/SKILL.md) | Scopes changes and rework in existing code and identifies effects on schemas, API contracts, and other services. | — |
+| [verify-and-evidence](skills/verify-and-evidence/SKILL.md) | Uses repository checks to reproduce bugs and verify changes, requires evidence and cleanup, and stops repeated failed fixes. | — |
 
 ## Installation
 
@@ -48,6 +51,9 @@ cd skills
 
 # List available skills
 ./scripts/install.sh --list
+
+# Install the three runtime skills globally
+./scripts/install.sh --scope global --skill spec-alignment --skill design-principles --skill verify-and-evidence
 
 # Install all skills to the current project (.agents/skills)
 ./scripts/install.sh
@@ -96,7 +102,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for frontmatter rules and authoring guide
 │   ├── new-skill.sh         # Scaffold a new skill from the template
 │   └── validate-skills.py   # Pure-Python validator (agentskills.io spec)
 ├── skills/
-│   └── repository-bootstrap/  # Repository assessment and setup
+│   ├── design-principles/     # Change scope and compatibility
+│   ├── repository-bootstrap/  # Repository assessment and setup
+│   ├── spec-alignment/        # Requirements and bug triage
+│   └── verify-and-evidence/   # Verification and failure handling
 ├── templates/
 │   └── SKILL.md.tmpl        # Frontmatter and section template
 ├── CONTRIBUTING.md
