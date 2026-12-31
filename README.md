@@ -4,9 +4,9 @@
 
 ### Reusable Agent Skills following the open standard.
 
-A personal collection of Agent Skills by [Alec Xu](https://github.com/xvvhang), compatible with Antigravity, Claude Code, Codex, OpenCode, and `npx skills`.
+Compatible with Antigravity, Claude Code, Codex, OpenCode, and `npx skills`.
 
-[Skills](#skills) · [Installation](#installation) · [Creating a Skill](#creating-a-skill) · [Structure](#repository-structure)
+[Skills](#skills-1) · [Installation](#installation) · [Creating a Skill](#creating-a-skill) · [Structure](#repository-structure)
 
 </div>
 
@@ -16,7 +16,7 @@ A personal collection of Agent Skills by [Alec Xu](https://github.com/xvvhang), 
 
 | Skill | Purpose | Template |
 | --- | --- | --- |
-| [repository-bootstrap](skills/repository-bootstrap/SKILL.md) | Set up new repositories or assess and maintain existing ones for coding agents. Covers project structure, documentation, local development, and isolated verification. | [Project parameters](skills/repository-bootstrap/assets/project-parameters.yaml) |
+| [repository-bootstrap](skills/repository-bootstrap/SKILL.md) | Scaffolds new repositories and improves `AGENTS.md`, local setup, and verification scripts in existing ones. | [Project parameters](skills/repository-bootstrap/assets/project-parameters.yaml) |
 
 ## Installation
 
@@ -107,4 +107,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for frontmatter rules and authoring guide
 ## Specification & License
 
 - Format specification: [agentskills.io/specification](https://agentskills.io/specification)
-- License: [MIT](LICENSE) © 2026 Alec Xu
+- License: [MIT](LICENSE)
