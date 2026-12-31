@@ -17,10 +17,13 @@ Compatible with Antigravity, Claude Code, Codex, OpenCode, and `npx skills`.
 | Skill | Purpose | Template |
 | --- | --- | --- |
 | [repository-bootstrap](skills/repository-bootstrap/SKILL.md) | Scaffolds new repositories and improves `AGENTS.md`, local setup, and verification scripts in existing ones. | [Project parameters](skills/repository-bootstrap/assets/project-parameters.yaml) |
+| [capy](skills/capy/SKILL.md) | Checks scope and acceptance criteria, then iterates through implementation, verification, and fixes until the task is complete or blocked. | — |
 | [spec-alignment](skills/spec-alignment/SKILL.md) | Checks expected behavior against the PRD when a request arrives or a conflict surfaces, and determines whether a reported bug needs a fix. | — |
 | [design-principles](skills/design-principles/SKILL.md) | Scopes changes and rework in existing code and identifies effects on schemas, API contracts, and other services. | — |
 | [verify-and-evidence](skills/verify-and-evidence/SKILL.md) | Uses repository checks to reproduce bugs and verify changes, requires evidence and cleanup, and stops repeated failed fixes. | — |
 | [commit-zh](skills/commit-zh/SKILL.md) | Writes and validates Git commit messages using English type prefixes (with `doc:` for docs) and concise Chinese descriptions. | — |
+
+Use `capy` for end-to-end implementation. It coordinates `spec-alignment`, `design-principles`, and `verify-and-evidence` as needed. If a decision affects only part of the work, the agent asks for clarification and continues independent tasks within the agreed scope.
 
 ## Installation
 
@@ -53,8 +56,8 @@ cd skills
 # List available skills
 ./scripts/install.sh --list
 
-# Install the three runtime skills globally
-./scripts/install.sh --scope global --skill spec-alignment --skill design-principles --skill verify-and-evidence
+# Install the four runtime skills globally
+./scripts/install.sh --scope global --skill capy --skill spec-alignment --skill design-principles --skill verify-and-evidence
 
 # Install all skills to the current project (.agents/skills)
 ./scripts/install.sh
@@ -103,6 +106,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for frontmatter rules and authoring guide
 │   ├── new-skill.sh         # Scaffold a new skill from the template
 │   └── validate-skills.py   # Pure-Python validator (agentskills.io spec)
 ├── skills/
+│   ├── capy/                  # Autonomous development and verification loop
 │   ├── commit-zh/             # Chinese Git commit message conventions
 │   ├── design-principles/     # Change scope and compatibility
 │   ├── repository-bootstrap/  # Repository assessment and setup
