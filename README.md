@@ -20,6 +20,7 @@ Compatible with Antigravity, Claude Code, Codex, OpenCode, and `npx skills`.
 | [spec-alignment](skills/spec-alignment/SKILL.md) | Checks expected behavior against the PRD when a request arrives or a conflict surfaces, and determines whether a reported bug needs a fix. | — |
 | [design-principles](skills/design-principles/SKILL.md) | Scopes changes and rework in existing code and identifies effects on schemas, API contracts, and other services. | — |
 | [verify-and-evidence](skills/verify-and-evidence/SKILL.md) | Uses repository checks to reproduce bugs and verify changes, requires evidence and cleanup, and stops repeated failed fixes. | — |
+| [commit-zh](skills/commit-zh/SKILL.md) | Writes and validates Git commit messages using English type prefixes (with `doc:` for docs) and concise Chinese descriptions. | — |
 
 ## Installation
 
@@ -102,6 +103,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for frontmatter rules and authoring guide
 │   ├── new-skill.sh         # Scaffold a new skill from the template
 │   └── validate-skills.py   # Pure-Python validator (agentskills.io spec)
 ├── skills/
+│   ├── commit-zh/             # Chinese Git commit message conventions
 │   ├── design-principles/     # Change scope and compatibility
 │   ├── repository-bootstrap/  # Repository assessment and setup
 │   ├── spec-alignment/        # Requirements and bug triage
